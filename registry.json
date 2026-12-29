@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "skills": [
+    {
+      "name": "jx3-ui-search-cli",
+      "description": "剑网 3 UI 素材检索、预览和界面引用查询",
+      "manifest": "manifests/jx3-ui-search-cli.json"
+    }
+  ]
+}
